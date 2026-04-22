@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript Object</title>
+  </head>
+  <body>
+    <h1>Car Information</h1>
+
+    <!-- This empty paragraph acts as a placeholder for the car's name -->
+    <p id="carInfo"></p>
+
+    <!-- These buttons have "onclick" attributes that trigger the JS functions --><!-- These buttons have "onclick" attributes that trigger the JS functions -->
+    <button class="car-btn" onclick="myCar.start(event)">Start</button>
+    <button class="car-btn" onclick="myCar.stop(event)">Stop</button>
+    <button class="car-btn" onclick="myCar.reset(event)">Reset Mileage</button>
+
+    <!-- This placeholder will show whether the car is running or stopped -->
+    <p id="status"></p>
+
+    <!-- This line links the logic file; without it, the buttons won't work -->
+    <script src="object.js"></script>
+  </body>
+</html>
